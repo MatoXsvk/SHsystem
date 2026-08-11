@@ -45,9 +45,9 @@ V aplikácii je možné importovať aj samostatné stránky:
 
 1. V pravom hornom rohu editora Nicepage kliknite na **Publish**.
 2. Zvoľte možnosť **HTML**.
-3. Potvrďte stlačením **Export HTML**.
-
-> **Upozornenie k licencii:** Na kompletný export celého Nicepage projektu, aby sa dal jednoducho importovať do iného Nicepage editoru, je potrebná **prémiová verzia** aplikácie (alebo aktívne mesačné skúšobné obdobie / Trial). Vďaka tomu je prenos projektov pomocou funkcie Export/Import jednoduchší.
+3. Stlačte **Export HTML**.
+4. Potvrďte stlačením **Export**
+   > **Upozornenie k licencii:** Na kompletný export celého Nicepage projektu, aby sa dal jednoducho importovať do iného Nicepage editoru, je potrebná **prémiová verzia** aplikácie (alebo aktívne mesačné skúšobné obdobie / Trial). Vďaka tomu je prenos projektov pomocou funkcie Export/Import jednoduchší.
 
 ## Práca s gitom a githubom
 
