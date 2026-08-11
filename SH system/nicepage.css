@@ -48397,32 +48397,53 @@ a.u-link.u-text-hover-color-var.hover {
 }
 @media (max-width: 767px) {
   .u-header .u-section-row-2 {
-    min-height: 210px;
+    min-height: 0;
   }
 
   .u-header .u-layout-wrap-1 {
     margin-top: 25px;
-    margin-bottom: 1px;
+    margin-bottom: 0;
     width: auto;
+  }
+
+  .u-header .u-layout-cell-1 {
+    min-height: 64px;
+    order: 0;
   }
 
   .u-header .u-container-layout-2 {
     padding-right: 10px;
   }
+
+  .u-header .u-layout-cell-2 {
+    min-height: 0;
+    order: 1;
+  }
+
+  .u-header .u-menu-1 {
+    width: auto;
+    margin-top: -45px;
+    margin-right: -123px;
+  }
+
+  .u-header .u-layout-cell-3 {
+    min-height: 0;
+    order: 2;
+  }
+
+  .u-header .u-btn-2 {
+    margin-top: -58px;
+    margin-right: 30px;
+  }
 }
 
 @media (max-width: 575px) {
-  .u-header .u-section-row-2 {
-    min-height: 0;
-  }
-
   .u-header .u-layout-wrap-1 {
     width: 100%;
     margin: 15px 0 0;
   }
 
   .u-header .u-layout-cell-1 {
-    order: 0;
     min-height: 72px;
   }
 
@@ -48436,8 +48457,12 @@ a.u-link.u-text-hover-color-var.hover {
   }
 
   .u-header .u-layout-cell-2 {
-    order: 1;
-    min-height: 50px;
+    min-height: 72px;
+  }
+
+  .u-header .u-menu-1 {
+    margin-top: 0;
+    margin-right: auto;
   }
 
   .u-header .u-hamburger-link-1 {
@@ -48445,13 +48470,17 @@ a.u-link.u-text-hover-color-var.hover {
   }
 
   .u-header .u-layout-cell-3 {
-    order: 2;
-    min-height: 50px;
+    min-height: 72px;
   }
 
   .u-header .u-container-layout-4 {
     padding-top: 10px;
     padding-bottom: 10px;
+  }
+
+  .u-header .u-btn-2 {
+    margin-top: 1px;
+    margin-right: auto;
   }
 }
 .u-block-b830-3:not([data-block-selected]):not([data-cell-selected]), .u-block-b830-3:not([data-block-selected]):not([data-cell-selected]):before, .u-block-b830-3:not([data-block-selected]):not([data-cell-selected]) > .u-container-layout:before {
@@ -48676,7 +48705,7 @@ a.u-link.u-text-hover-color-var.hover {
 
 .u-footer .u-btn-6 {
   font-size: 1.125rem;
-  margin: -53px auto 0 23px;
+  margin: -55px auto 0 20px;
 }
 
 .u-footer .u-layout-cell-5 {
@@ -48804,10 +48833,8 @@ a.u-link.u-text-hover-color-var.hover {
 
   .u-footer .u-text-5 {
     font-size: 1rem;
-    width: auto;
     margin-top: 22px;
-    margin-left: 18px;
-    margin-right: 18px;
+    margin-left: auto;
   }
 
   .u-footer .u-layout-cell-4 {
@@ -48828,11 +48855,6 @@ a.u-link.u-text-hover-color-var.hover {
     margin-top: 21px;
     margin-left: 0;
     margin-right: 0;
-  }
-
-  .u-footer .u-btn-6 {
-    margin-top: -57px;
-    margin-left: 20px;
   }
 
   .u-footer .u-layout-cell-5 {
@@ -48890,10 +48912,8 @@ a.u-link.u-text-hover-color-var.hover {
   }
 
   .u-footer .u-text-5 {
-    margin-top: 0;
-    margin-left: 19px;
-    margin-right: 19px;
     font-size: 1.125rem;
+    margin-top: 0;
   }
 
   .u-footer .u-layout-cell-4 {
@@ -48939,11 +48959,15 @@ a.u-link.u-text-hover-color-var.hover {
 }
 @media (max-width: 767px) {
    .u-footer {
-    min-height: 614px;
+    min-height: 650px;
+  }
+
+  .u-footer .u-layout-wrap-1 {
+    margin-top: 40px;
   }
 
   .u-footer .u-layout-cell-1 {
-    min-height: 100px;
+    min-height: 63px;
   }
 
   .u-footer .u-container-layout-1 {
@@ -48951,11 +48975,15 @@ a.u-link.u-text-hover-color-var.hover {
   }
 
   .u-footer .u-layout-cell-2 {
-    min-height: 100px;
+    min-height: 63px;
   }
 
   .u-footer .u-container-layout-2 {
     padding-left: 10px;
+  }
+
+  .u-footer .u-layout-wrap-2 {
+    margin-bottom: 0;
   }
 
   .u-footer .u-layout-cell-3 {
@@ -48969,6 +48997,7 @@ a.u-link.u-text-hover-color-var.hover {
 
   .u-footer .u-text-5 {
     font-size: 1rem;
+    margin-left: 0;
   }
 
   .u-footer .u-layout-cell-4 {
@@ -48981,7 +49010,7 @@ a.u-link.u-text-hover-color-var.hover {
   }
 
   .u-footer .u-btn-6 {
-    margin-top: -55px;
+    margin-top: -50px;
   }
 
   .u-footer .u-container-layout-5 {
@@ -49041,8 +49070,6 @@ a.u-link.u-text-hover-color-var.hover {
 
   .u-footer .u-text-5 {
     margin-top: 6px;
-    margin-right: 36px;
-    margin-left: 0;
   }
 
   .u-footer .u-layout-cell-4 {
@@ -49056,10 +49083,6 @@ a.u-link.u-text-hover-color-var.hover {
   .u-footer .u-text-6 {
     margin-top: 19px;
     margin-right: 258px;
-  }
-
-  .u-footer .u-btn-6 {
-    margin-top: -50px;
   }
 
   .u-footer .u-container-layout-5 {
