@@ -19,7 +19,7 @@ Po prvýkrát môžete projekt otvoriť **dvoma spôsobmi**:
 ### 2. Spôsob: Priame nakopírovanie do adresára _(aktuálna verzia)_
 
 1. Nájdite v počítači lokálny adresár, do ktorého **Nicepage** ukladá projekty (napr. `C:\Users\admin\Documents\Nicepage`).
-2. Skopírujte doň celý priečinok projektu (napr. `Site_132…`).
+2. Skopírujte doň celý priečinok projektu `Site_535214736` z tohto repozitára.
 3. Reštartujte aplikáciu Nicepage (zatvorte a znova otvorte). Projekt sa automaticky zobrazí v ponuke.
 
 ---
@@ -51,15 +51,26 @@ V aplikácii je možné importovať aj samostatné stránky:
 
 ## Práca s gitom a githubom
 
-> **Poznámka:** S gitom sa dá pracovať aj cez konzolu po stiahnutí gitu, prejdenia do priečinka, kde chceme mať projekt a použitím týchto príkazov:
->
-> 1. `git clone https://github.com/MatoXsvk/SHsystem.git` na prvotné stiahnutie projektu
-> 2. `git pull` na stiahnutie zmien z githubu
-> 3. `git add .` na zaznamenanie lokálnych zmien
-> 4. `git commit -m` na uloženie zmien s komentárom na lokálny stroj
-> 5. `git push` na nahranie na server githubu
->
-> Najlepšie je exportovať jednotlivé stránky do `exports` a na koniec skopírovať priečinok projektu `Site_132296124` niekde v priečinku `Nicepage`.
+Repozitár je na GitHube (`origin`): https://github.com/MatoXsvk/SHsystem.git
+
+### Čo je v repozitári
+
+- `SH system/` – exportované HTML stránky (výstup z **Publish > HTML**), z ktorých sa stránka nasadzuje.
+- `Site_535214736/` – aktuálny zdrojový projekt Nicepage. Priečinok sa môže po prekopírovaní alebo importe premenovať, preto ho po každej väčšej úprave nahraďte aktuálnym z priečinka `Nicepage`.
+- `exports/` a `pages/` – staršie zálohy (`.zip`), môžu byť zastarané.
+
+### Postup po úprave stránky
+
+1. `git pull` – stiahnutie zmien z githubu.
+2. Upravte stránku v Nicepage a uložte projekt.
+3. **Publish > HTML > Export HTML** – export prepíše súbory v `SH system/`.
+4. Prekopírujte aktuálny priečinok projektu z `Documents\Nicepage` do repozitára (nahraďte `Site_535214736`).
+5. `git status` a `git diff` – skontrolujte, že sa zmenili len očakávané súbory.
+6. `git add .` – zaznamenanie zmien.
+7. `git commit -m "Popis zmeny"` – uloženie zmien lokálne. Zmeny projektu a exportovaných stránok dávajte do samostatných commitov.
+8. `git push` – nahranie na github.
+
+> **Poznámka:** Zmena odkazu v hlavičke alebo pätičke sa premietne do všetkých exportovaných stránok (`index.html`, `Kontakt.html`, `blog/*.html` …). Upozornenia `LF will be replaced by CRLF` pri `git add` sú v poriadku.
 
 ### Stiahnutie a nahratie zmien
 
